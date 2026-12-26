@@ -156,7 +156,7 @@ nav a:hover {
 .cd .im {
     width: 50px;
     height: 50px;
-    margin: 0 auto 20px;s
+    margin: 0 auto 20px;
 }
 
 .cd h3 {
@@ -280,4 +280,227 @@ footer .so a {
     width: 20px;
     height: 20px;
     color: white;
+}
+@media (max-width: 600px) {
+
+    body {
+        overflow-x: hidden;
+    }
+    header {
+        padding: 15px 7%;
+    }
+
+    nav {
+        position: relative;
+    }
+
+    nav h2 {
+        font-size: 19px;
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    nav::after {
+        content: "\2630";
+        font-size: 23px;
+        color: #69b99d;
+        cursor: pointer;
+    }
+    .he {
+        flex-direction: column;
+        padding: 0 7% 55px;
+        min-height: auto;
+        gap: 25px;
+    }
+
+    .he .im {
+        order: -1;
+        width: 100%;
+        height: 220px;
+        margin-top: 20px;
+    }
+
+    .he .im img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .he .tx {
+        text-align: center;
+        width: 100%;
+    }
+
+    .he .tx h1 {
+        font-size: 25px;
+        line-height: 1.3;
+        margin-bottom: 15px;
+    }
+
+    .he .tx p {
+        font-size: 13px;
+        margin-bottom: 20px;
+    }
+
+    .bt {
+        padding: 13px 20px;
+        font-size: 12px;
+    } 
+
+    section.so {
+        flex-direction: column;
+        padding: 50px 7%;
+        gap: 30px;
+    }
+
+    section.so .im {
+        width: 100%;
+        height: 220px;
+    }
+
+    section.so .im img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    section.so .tx {
+        width: 100%;
+    }
+
+    section.so h2 {
+        font-size: 25px;
+        margin-bottom: 18px;
+    }
+
+    section.so p {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+    .sv {
+        padding: 55px 7%;
+    }
+
+    .tt h2 {
+        font-size: 26px;
+    }
+
+    .tt p {
+        font-size: 13px;
+        margin-bottom: 35px;
+    }
+
+    .tt p br {
+        display: none;
+    }
+
+    .cr {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .sv .cd {
+        width: 100%;
+        padding: 35px 25px;
+    }
+
+    .cd .im {
+        width: 50px;
+        height: 50px;
+        margin: 0 auto 20px;
+    }
+
+    .cd h3 {
+        font-size: 18px;
+    }
+
+    .cd p {
+        font-size: 13px;
+    }
+    .dp {
+        padding: 55px 7%;
+    }
+
+    .dp h2 {
+        font-size: 25px;
+        text-align: left;
+        margin-bottom: 35px;
+    }
+
+    .dp .cr {
+        flex-direction: column;
+    }
+
+    .dp .cd {
+        width: 100%;
+        padding: 25px 20px;
+    }
+
+    .dp .cd p {
+        font-size: 13px;
+        line-height: 1.7;
+    }
+
+    .us {
+        margin-top: 20px;
+    }
+    .po {
+        margin-top: 30px;
+    }
+    .co {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+        padding: 55px 7%;
+    }
+
+    .co .tx {
+        width: 100%;
+    }
+
+    .co h2 {
+        font-size: 25px;
+    }
+
+    .co p {
+        font-size: 13px;
+    }
+
+    .co .tx p br {
+        display: none;
+    }
+
+    .in {
+        width: 100%;
+    }
+
+    .in p {
+        font-size: 12px;
+        gap: 12px;
+        margin: 20px 0;
+    }
+    footer {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 25px;
+        padding: 35px 7%;
+    }
+
+    footer h2 {
+        font-size: 20px;
+    }
+
+    footer p {
+        font-size: 12px;
+    }
+
+    footer .so {
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+        padding: 0;
+    }
+
 }
